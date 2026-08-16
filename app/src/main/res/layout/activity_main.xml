@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- ===================== HEADER (the only title in the app) ===================== -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@drawable/bg_header_curve"
+        android:paddingTop="20dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+    <!-- ===================== SCROLLABLE CONTENT (never clips, any orientation) ===================== -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="-20dp"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@color/background_light">
+
+            <!-- ===================== QUIZ SCREEN ===================== -->
+            <LinearLayout
+                android:id="@+id/quiz_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="24dp">
+
+                <TextView
+                    android:id="@+id/question_number_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:textSize="14sp"
+                    android:textColor="@color/text_secondary"
+                    tools:text="Question 1 of 5" />
+
+                <TextView
+                    android:id="@+id/question_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="18dp"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    tools:text="Question text goes here" />
+
+                <TextView
+                    android:id="@+id/cheat_warning_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="16dp"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cheat_warning_red"
+                    android:text="@string/cheating_wrong_message"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/true_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/answer_button_background"
+                    android:textColor="@color/answer_button_text"
+                    android:text="@string/true_button" />
+
+                <Button
+                    android:id="@+id/false_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/answer_button_background"
+                    android:textColor="@color/answer_button_text"
+                    android:text="@string/false_button" />
+
+                <Button
+                    android:id="@+id/cheat_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/cheat_amber"
+                    android:textColor="@color/white"
+                    android:text="@string/cheat_button" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/prev_button"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/bg_pill"
+                        android:backgroundTint="@color/prev_button_background"
+                        android:textColor="@color/prev_button_text"
+                        android:text="@string/prev_button"
+                        android:drawableStart="@drawable/ic_arrow_back_gray"
+                        android:drawablePadding="6dp" />
+
+                    <Button
+                        android:id="@+id/next_button"
+                        android:layout_width="0dp"
+                        android:layout_height="48dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/bg_pill"
+                        android:backgroundTint="@color/header_purple"
+                        android:textColor="@color/white"
+                        android:text="@string/next_button"
+                        android:drawableEnd="@drawable/ic_arrow_forward"
+                        android:drawablePadding="6dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- ===================== RESULT SCREEN ===================== -->
+            <LinearLayout
+                android:id="@+id/result_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="24dp"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/score_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="26sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:gravity="center"
+                    tools:text="You scored 80 out of 100" />
+
+                <TextView
+                    android:id="@+id/result_cheat_warning_text_view"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/cheat_warning_red"
+                    android:text="@string/cheating_wrong_message"
+                    android:visibility="gone" />
+
+                <Button
+                    android:id="@+id/close_quiz_button"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="28dp"
+                    android:background="@drawable/bg_pill"
+                    android:backgroundTint="@color/header_purple"
+                    android:textColor="@color/white"
+                    android:text="@string/close_quiz_button" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>

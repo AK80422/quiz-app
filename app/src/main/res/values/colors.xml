@@ -1,0 +1,15 @@
+<resources>
+    <color name="header_purple">#534AB7</color>
+    <color name="answer_purple">#7F77DD</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="disabled_silver">#BDBDBD</color>
+    <color name="cheat_amber">#EF6C00</color>
+    <color name="cheat_warning_red">#D32F2F</color>
+    <color name="background_light">#F5F5F7</color>
+    <color name="text_secondary">#666666</color>
+
+    <color name="prev_bg_enabled">#E4E2F5</color>
+    <color name="prev_bg_disabled">#F0F0F0</color>
+</resources>

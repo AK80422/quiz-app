@@ -1,0 +1,4 @@
+com.example.geoquiz.test.app-updated_navigation_xml-0 C:\Users\Haniya\Downloads\GeoQuiz (5)\GeoQuiz\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.geoquiz.test.app-packageDebugAndroidTestResources-1 C:\Users\Haniya\Downloads\GeoQuiz (5)\GeoQuiz\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\merged.dir
+com.example.geoquiz.test.app-packageDebugAndroidTestResources-2 C:\Users\Haniya\Downloads\GeoQuiz (5)\GeoQuiz\app\build\intermediates\incremental\debugAndroidTest\packageDebugAndroidTestResources\stripped.dir
+com.example.geoquiz.test.app-debugAndroidTest-3 C:\Users\Haniya\Downloads\GeoQuiz (5)\GeoQuiz\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

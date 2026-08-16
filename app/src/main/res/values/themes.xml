@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.GeoQuiz" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/header_purple</item>
+
+        <item name="colorPrimaryDark">@color/header_purple</item>
+
+        <item name="colorAccent">@color/answer_purple</item>
+    </style>
+</resources>

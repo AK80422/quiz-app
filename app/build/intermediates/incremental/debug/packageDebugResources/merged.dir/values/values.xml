@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="answer_purple">#7F77DD</color>
+    <color name="background_light">#F5F5F7</color>
+    <color name="black">#000000</color>
+    <color name="cheat_amber">#EF6C00</color>
+    <color name="cheat_warning_red">#D32F2F</color>
+    <color name="disabled_silver">#BDBDBD</color>
+    <color name="header_purple">#534AB7</color>
+    <color name="prev_bg_disabled">#F0F0F0</color>
+    <color name="prev_bg_enabled">#E4E2F5</color>
+    <color name="text_secondary">#666666</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Quiz App</string>
+    <string name="back_button_description">Back</string>
+    <string name="cheat_button">CHEAT</string>
+    <string name="cheat_instructions">Are you sure you want this? The Quiz Gods will be watching\u2026</string>
+    <string name="cheating_wrong_message">Cheating is wrong</string>
+    <string name="close_quiz_button">CLOSE QUIZ</string>
+    <string name="false_button">FALSE</string>
+    <string name="next_button">NEXT</string>
+    <string name="prev_button">PREV</string>
+    <string name="question_africa">The Sahara Desert is located in Africa.</string>
+    <string name="question_americas">Mount Everest is located in the Americas.</string>
+    <string name="question_australia">Australia is a continent, not just a country.</string>
+    <string name="question_mideast">The Nile River is located in South America.</string>
+    <string name="question_number_format">Question %1$d of %2$d</string>
+    <string name="question_oceans">The Pacific Ocean is the largest ocean on Earth.</string>
+    <string name="score_format">You scored %1$d out of %2$d</string>
+    <string name="show_answer_button">Show Answer</string>
+    <string name="submit_button">SUBMIT</string>
+    <string name="true_button">TRUE</string>
+    <style name="Theme.GeoQuiz" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/header_purple</item>
+
+        <item name="colorPrimaryDark">@color/header_purple</item>
+
+        <item name="colorAccent">@color/answer_purple</item>
+    </style>
+</resources>

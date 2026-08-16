@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_arrow_back_gray.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_arrow_back_gray.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_check.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/layout_activity_main.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/color_answer_button_text.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/color/answer_button_text.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_bg_pill.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/bg_pill.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/color_prev_button_text.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/color/prev_button_text.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_bg_header_curve.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/bg_header_curve.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/layout_activity_cheat.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/layout/activity_cheat.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/color_answer_button_background.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/color/answer_button_background.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/color_prev_button_background.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/color/prev_button_background.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_arrow_forward.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_arrow_forward.xml"
+    },
+    {
+        "merged": "com.example.geoquiz.app-debug-24:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.geoquiz.app-main-26:/drawable/ic_launcher_foreground.xml"
+    }
+]
